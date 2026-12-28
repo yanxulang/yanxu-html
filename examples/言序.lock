@@ -4,16 +4,16 @@ target = "x86_64-unknown-linux-gnu"
 generator = "2.0.0"
 
 [root_dependencies]
-"言页" = "言页@2.0.0#a5b4b144f221-db7574c9fc2e54da"
+"言页" = "言页@2.0.0#a5b4b144f221-46b049cef787eba7"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "言页@2.0.0#a5b4b144f221-db7574c9fc2e54da"
+id = "言页@2.0.0#a5b4b144f221-46b049cef787eba7"
 name = "言页"
 version = "2.0.0"
 source = "path:.."
-checksum = "db7574c9fc2e54da037d7370964d712c79ade7dddab1fc980eed4cab288e0193"
+checksum = "46b049cef787eba7a9cec04c23fb3a1b3dc30774fb99403ef142f0e2cce56dcc"
 entry = "src/言序HTML.yx"
 target = "x86_64-unknown-linux-gnu"
 minimum_yanxu = ">=2.0.0"

@@ -133,7 +133,7 @@ jobs:
           for report in "$RUNNER_TEMP/benchmark-source.txt" "$RUNNER_TEMP/benchmark-release.txt"; do
             test "$(wc -l < "$report")" -eq 1
             grep -Eq '^\{.*\}$' "$report"
-            for field in '轮数：50' '文章数：20' '完整字符：145600' '增量字符：145600' '增量片段：19050'; do
+            for field in '轮数：50' '文章数：20' '完整字符：139600' '增量字符：139600' '增量片段：19050'; do
               grep -Fq "$field" "$report"
             done
           done
