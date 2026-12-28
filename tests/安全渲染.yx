@@ -35,7 +35,7 @@
 令 已拒绝混淆：理 为 假；
 
 试 则
-    HTML.属性（「src」，「java	script:alert(1)」）；
+    HTML.属性（「src」，「java\tscript:alert(1)」）；
 救 所误 则
     置 已拒绝混淆 为 真；
 终

@@ -1,22 +1,22 @@
 lock_version = 2
-manifest_checksum = "2a7034c6624ed1be6adba33a1f65f9746c807bb57c4256fe62060c8c7cfa17c6"
+manifest_checksum = "b17dddec3a253db7f15bda60d02aab778fc05a72116fc079d9242695f5561f3a"
 target = "x86_64-unknown-linux-gnu"
-generator = "1.1.12"
+generator = "2.0.0"
 
 [root_dependencies]
-"言页" = "言页@1.0.0#a5b4b144f221-b42222486e3c4a25"
+"言页" = "言页@2.0.0#a5b4b144f221-db7574c9fc2e54da"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "言页@1.0.0#a5b4b144f221-b42222486e3c4a25"
+id = "言页@2.0.0#a5b4b144f221-db7574c9fc2e54da"
 name = "言页"
-version = "1.0.0"
+version = "2.0.0"
 source = "path:.."
-checksum = "b42222486e3c4a258ee775c0cc082727658de3aa789ba9b0b96323c1043e75b2"
+checksum = "db7574c9fc2e54da037d7370964d712c79ade7dddab1fc980eed4cab288e0193"
 entry = "src/言序HTML.yx"
 target = "x86_64-unknown-linux-gnu"
-minimum_yanxu = ">=1.1.12"
+minimum_yanxu = ">=2.0.0"
 
 [package.dependencies]
 
