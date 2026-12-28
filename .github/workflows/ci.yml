@@ -20,8 +20,8 @@ jobs:
         with:
           repository: YanXuLang/yanxu
           path: .yanxu/toolchain
-          ref: 0e66486b4723ba96ed0ee67a43f301a03da062d0 # yanxu 1.1.12
-      - name: 构建言序 1.1.12
+          ref: v2.0.0
+      - name: 构建言序 2.0.0
         run: cargo build --manifest-path .yanxu/toolchain/Cargo.toml --locked --release --bin yanxu
       - name: 清单、版本、权限与项目结构
         shell: sh
@@ -44,8 +44,8 @@ jobs:
 
           for manifest in 言序.toml examples/言序.toml benchmarks/言序.toml; do
             version="$(sed -n 's/^版本 = "\([^"]*\)"$/\1/p' "$manifest" | head -n 1)"
-            test "$version" = "1.0.0"
-            grep -Fq '言序 = ">=1.1.12"' "$manifest"
+            test "$version" = "2.0.0"
+            grep -Fq '言序 = ">=2.0.0"' "$manifest"
             grep -Fq '许可 = "MIT"' "$manifest"
             grep -Fq '文件 = []' "$manifest"
             grep -Fq '网络 = []' "$manifest"
@@ -57,14 +57,14 @@ jobs:
           done
 
           grep -Fq '名称 = "言页"' 言序.toml
-          grep -Fq '公 定 版本：文 为 「1.0.0」；' src/言序HTML.yx
-          grep -Fq '言页 = { 路径 = "..", 版 = "^1.0" }' examples/言序.toml
-          grep -Fq '言页 = { 路径 = "..", 版 = "^1.0" }' benchmarks/言序.toml
+          grep -Fq '公 定 版本：文 为 「2.0.0」；' src/言序HTML.yx
+          grep -Fq '言页 = { 路径 = "..", 版 = "^2.0" }' examples/言序.toml
+          grep -Fq '言页 = { 路径 = "..", 版 = "^2.0" }' benchmarks/言序.toml
           grep -Fq '引「包:言页」为 HTML；' examples/组件.yx
           grep -Fq '引「包:言页」为 HTML；' examples/增量页面.yx
           grep -Fq '引「包:言页」为 HTML；' benchmarks/安全渲染性能.yx
-          grep -Fq '"言页" = "言页@1.0.0#' examples/言序.lock
-          grep -Fq '"言页" = "言页@1.0.0#' benchmarks/言序.lock
+          grep -Fq '"言页" = "言页@2.0.0#' examples/言序.lock
+          grep -Fq '"言页" = "言页@2.0.0#' benchmarks/言序.lock
           ruby -e 'text = File.read("言序.toml"); body = text[/^\[依赖\]\n(.*?)(?=^\[|\z)/m, 1]; abort "根包不得含第三方依赖" unless body&.strip == ""'
       - name: 格式、文档与机器 API
         shell: sh
@@ -133,7 +133,7 @@ jobs:
           for report in "$RUNNER_TEMP/benchmark-source.txt" "$RUNNER_TEMP/benchmark-release.txt"; do
             test "$(wc -l < "$report")" -eq 1
             grep -Eq '^\{.*\}$' "$report"
-            for field in '轮数：50' '文章数：20' '完整字符：145600' '增量字符：145600' '增量片段：19050'; do
+            for field in '轮数：50' '文章数：20' '完整字符：139600' '增量字符：139600' '增量片段：19050'; do
               grep -Fq "$field" "$report"
             done
           done

@@ -29,7 +29,7 @@ end
 abort "缺少文档：#{missing_files.join('、')}" unless missing_files.empty?
 
 api = JSON.parse(api_path.read)
-abort "API 清单格式必须是 1" unless api.fetch("format_version") == 1
+abort "API 清单格式必须是 2" unless api.fetch("format_version") == 2
 abort "API 清单语言必须是 yanxu" unless api.fetch("language") == "yanxu"
 abort "API 清单模块必须是言序HTML" unless api.fetch("module") == "言序HTML"
 
