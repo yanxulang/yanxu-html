@@ -101,9 +101,9 @@
 
 测试.相等（HTML.元素（「div」，【HTML.属性（「data-id」，「42」），HTML.属性（「aria-label」，「说明」）】，【】）.渲染（），「<div data-id="42" aria-label="说明"></div>」）；
 
-令 外部属性：列 为 【HTML.属性（「class」，「first」）】；
+令 外部属性：列<任意> 为 【HTML.属性（「class」，「first」）】；
 
-令 外部子项：列 为 【HTML.文字（「甲」）】；
+令 外部子项：列<任意> 为 【HTML.文字（「甲」）】；
 
 定 已隔离 为 HTML.元素（「div」，外部属性，外部子项）；
 
